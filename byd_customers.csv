@@ -1,0 +1,503 @@
+customer_id,full_name,email,phone,date_of_birth,signup_date,customer_type,company_name,tax_id,address,country,preferred_contact,loyalty_score
+CUST_0001,Patricia Smith,patricia.smith@hotmail.com,+52 751-532-14,1952-09-03,2016-01-19,individual,,,"Main St 259, City_144, 27062",Italy,sms,0.716
+CUST_0002,Joseph Jackson,joseph.jackson@hotmail.com,(639) 320 881,1980-03-13,2016-02-23,individual,,,"Rue 50, City_89, 80131",China,email,0.265
+CUST_0003,Sarah Brown,sarah.brown@yahoo.com,(747) 296 821,1956-03-29,2015-07-07,individual,,,"High St 149, City_60, 14238",UK,sms,0.38
+CUST_0004,Jennifer Lopez,jennifer.lopez@gmail.com,+49643863022,1991-06-22,2019-04-04,individual,,,"Pine Rd 328, City_176, 43504",Italy,email,0.843
+CUST_0005,Mary Hernandez,mary.hernandez@yahoo.com,+44775942977,1994-10-15,2019-06-09,company,TransGlobal 37,TAX358607,"Avenida 288, City_192, 77622",UK,sms,0.428
+CUST_0006,Linda Jones,linda.jones@gmail.com,+49782665285,1987-11-16,2021-09-08,individual,,,"Via 196, City_136, 33953",France,email,0.971
+CUST_0007,Sarah Rodriguez,sarah.rodriguez@company.com,+86 784-996-43,1994-11-29,2023-07-18,individual,,,"Avenida 55, City_164, 67540",UK,phone,0.609
+CUST_0008,Jennifer Moore,jennifer.moore@gmail.com,+86 628-471-49,1971-06-26,2015-08-26,individual,,,"High St 291, City_22, 96932",Mexico,email,0.486
+CUST_0009,John Jones,john.jones@hotmail.com,656854146,1998-05-20,2023-06-21,individual,,,"Avenida 103, City_103, 89039",Mexico,sms,0.65
+CUST_0010,Joseph Brown,joseph.brown@gmail.com,+39601930277,1956-05-15,2022-12-09,individual,,,"High St 118, City_9, 44309",Portugal,phone,0.071
+CUST_0011,Jessica Miller,jessica.miller@yahoo.com,709269327,1967-01-31,2016-01-22,individual,,,"Rue 221, City_109, 54883",France,email,0.467
+CUST_0012,Mary Gonzalez,mary.gonzalez@gmail.com,637629899,1987-11-07,2017-01-21,individual,,,"High St 128, City_114, 73132",France,email,0.098
+CUST_0013,Linda Garcia,linda.garcia@byd-dealers.co,600578578,1985-01-10,2017-12-22,company,TransGlobal 74,TAX865990,"Via 285, City_40, 25890",Brazil,email,0.297
+CUST_0014,Sarah Johnson,sarah.johnson@yahoo.com,+52615268494,1995-07-24,2015-11-25,company,AutoCorp 153,,"Strasse 121, City_31, 75668",Brazil,email,0.246
+CUST_0015,Robert Wilson,robert.wilson@company.com,(661) 371 505,1961-09-28,2022-07-14,individual,,,"Rue 235, City_193, 10508",France,email,0.009
+CUST_0016,Sarah Miller,sarah.miller@company.com,(672) 261 548,1998-09-26,2022-11-21,individual,,,"Main St 335, City_171, 73692",Germany,email,0.299
+CUST_0017,William Brown,william.brown@hotmail.com,+55792632554,1980-10-05,2017-04-13,individual,,,"Via 136, City_65, 7658",Portugal,sms,0.092
+CUST_0018,Mary Smith,mary.smith@company.com,750567291,1950-11-13,2016-04-03,individual,,,"Main St 77, City_95, 77350",Germany,sms,0.553
+CUST_0019,Mary Martinez,mary.martinez@gmail.com,+39779028575,1959-03-23,2018-12-19,individual,,,"Oak Ave 209, City_61, 22299",USA,phone,0.976
+CUST_0020,James Garcia,james.garcia@byd-dealers.co,(640) 906 818,1959-09-13,2019-04-16,company,TransGlobal 57,TAX582662,"Avenida 180, City_59, 30219",USA,phone,0.024
+CUST_0021,David Rodriguez,david.rodriguez@company.com,782406754,1998-02-08,2018-09-18,company,AutoCorp 67,TAX378361,"High St 20, City_153, 57959",USA,whatsapp,0.346
+CUST_0022,Karen Thomas,karen.thomas@hotmail.com,+1 733-925-78,2011-08-15,2023-01-25,company,MobileSolutions 94,TAX796503,"Rue 170, City_170, 17334",Mexico,whatsapp,0.72
+CUST_0023,Elizabeth Wilson,elizabeth.wilson@yahoo.com,781816150,2017-02-12,2025-02-14,individual,,,"Avenida 292, City_104, 72819",Portugal,whatsapp,0.834
+CUST_0024,Michael Wilson,michael.wilson@company.com,+86737217224,1992-06-14,2023-11-26,company,MobileSolutions 169,,"Rue 264, City_24, 99453",Italy,whatsapp,0.235
+CUST_0025,Michael Jones,,+86 716-524-90,2001-08-24,2017-03-07,individual,,,"Via 197, City_103, 32979",France,email,0.148
+CUST_0026,Susan Davis,susan.davis@yahoo.com,+52632576951,1990-12-14,2016-06-30,individual,,,"Rue 342, City_194, 59008",Mexico,sms,0.613
+CUST_0027,Joseph Garcia,joseph.garcia@company.com,768241502,1971-06-19,2018-01-29,individual,,,"Pine Rd 147, City_70, 45020",Germany,email,0.32
+CUST_0028,John Davis,john.davis@hotmail.com,(738) 577 525,1955-08-03,2017-04-27,individual,,,"Main St 200, City_196, 76456",UK,email,0.38
+CUST_0029,Elizabeth Gonzalez,elizabeth.gonzalez@byd-dealers.co,+52731058103,1969-09-08,2018-01-22,individual,,,"Strasse 15, City_87, 88670",Germany,sms,0.679
+CUST_0030,Joseph Jones,joseph.jones@byd-dealers.co,+34 764-538-27,1991-06-03,2017-01-14,individual,,,"Rue 195, City_55, 60598",Portugal,sms,0.327
+CUST_0031,Susan Rodriguez,susan.rodriguez@yahoo.com,+44774521727,1956-02-27,2023-10-05,company,AutoCorp 194,,"Pine Rd 127, City_6, 82439",China,phone,0.152
+CUST_0032,Patricia Jackson,patricia.jackson@company.com,+49 799-938-30,1977-11-27,2016-03-18,individual,,,"Strasse 160, City_102, 94718",France,phone,0.198
+CUST_0033,Elizabeth Martin,elizabeth.martin@yahoo.com,777575782,1983-03-31,2015-10-10,individual,,,"Main St 175, City_108, 65251",China,whatsapp,0.106
+CUST_0034,John Wilson,john.wilson@company.com,724788603,1989-01-28,2024-04-05,individual,,,"Rue 138, City_63, 12359",Italy,sms,0.279
+CUST_0035,Joseph Jackson,joseph.jackson@gmail.com,+44730875689,1969-01-11,2018-12-24,individual,,,"Avenida 175, City_153, 92905",Mexico,email,0.88
+CUST_0036,Michael Williams,michael.williams@yahoo.com,720305938,1951-07-20,2016-01-17,individual,,,"Pine Rd 208, City_79, 88026",Mexico,sms,0.582
+CUST_0037,Thomas Lopez,thomas.lopez@company.com,(678) 357 336,1960-10-28,2023-02-02,individual,,,"Oak Ave 62, City_50, 29361",Brazil,whatsapp,0.739
+CUST_0038,Thomas Martin,thomas.martin@hotmail.com,+44681139339,1951-04-09,2022-12-10,individual,,,"Main St 141, City_14, 73529",China,phone,0.292
+CUST_0039,Patricia Smith,patricia.smith@byd-dealers.co,(722) 216 941,1955-11-12,2019-06-30,individual,,,"Main St 296, City_39, 20555",France,whatsapp,0.811
+CUST_0040,Linda Brown,linda.brown@yahoo.com,720934054,1989-09-20,2018-05-02,company,TransGlobal 79,TAX163156,"High St 313, City_196, 28235",France,whatsapp,0.626
+CUST_0041,Jennifer Davis,jennifer.davis@gmail.com,678184321,1952-12-05,2017-08-06,individual,,,"Via 145, City_19, 91096",Brazil,whatsapp,0.233
+CUST_0042,Michael Wilson,michael.wilson@hotmail.com,+49 615-269-49,2003-05-21,2023-05-26,individual,,,"Via 148, City_32, 62433",Portugal,sms,0.689
+CUST_0043,Thomas Moore,thomas.moore@gmail.com,(606) 193 334,2010-06-30,2024-05-17,company,Midas 6,TAX804938,"Main St 138, City_196, 23962",Portugal,sms,0.471
+CUST_0044,Jennifer Jackson,jennifer.jackson@gmail.com,(682) 786 207,1964-06-05,2018-09-12,individual,,,"Avenida 254, City_170, 53488",China,email,0.814
+CUST_0045,Robert Hernandez,robert.hernandez@byd-dealers.co,710930301,1954-11-12,2017-02-07,individual,,,"Via 319, City_161, 58939",Portugal,phone,0.76
+CUST_0046,Sarah Jones,sarah.jones@byd-dealers.co,+55790530876,1964-03-17,2018-06-26,individual,,,"Strasse 283, City_24, 30451",China,email,0.992
+CUST_0047,Patricia Jones,patricia.jones@yahoo.com,726760532,1971-11-13,2020-02-14,individual,,,"Pine Rd 197, City_154, 67616",France,phone,0.746
+CUST_0048,William Wilson,william.wilson@company.com,(750) 693 775,1993-12-05,2024-09-14,individual,,,"Via 276, City_89, 44573",China,sms,0.552
+CUST_0049,David Miller,david.miller@byd-dealers.co,+1 681-862-70,2013-04-08,2025-03-30,individual,,,"Oak Ave 198, City_127, 5852",France,whatsapp,0.126
+CUST_0050,Joseph Brown,joseph.brown@hotmail.com,+49 720-900-43,1980-05-16,2021-12-27,individual,,,"High St 333, City_85, 89389",UK,sms,0.859
+CUST_0051,Jessica Moore,,+351624261017,1988-12-07,2016-02-08,individual,,,"Via 52, City_43, 91964",Spain,email,0.299
+CUST_0052,David Johnson,david.johnson@hotmail.com,+1645629638,1965-09-15,2015-11-20,individual,,,"Pine Rd 196, City_128, 77435",Portugal,sms,0.143
+CUST_0053,Joseph Rodriguez,joseph.rodriguez@byd-dealers.co,+52619827153,1989-08-18,2018-11-16,company,GreenFleet 164,TAX823846,"Via 129, City_78, 27111",France,sms,0.999
+CUST_0054,Linda Gonzalez,linda.gonzalez@company.com,,2009-01-19,2019-06-10,individual,,,"Main St 290, City_156, 98671",Italy,whatsapp,0.497
+CUST_0055,Karen Lopez,karen.lopez@company.com,+49 760-761-15,1977-09-19,2023-11-05,individual,,,"Rue 297, City_188, 18224",UK,whatsapp,0.09
+CUST_0056,Susan Garcia,susan.garcia@company.com,+351668979880,1993-03-25,2024-01-17,individual,,,"High St 174, City_120, 10869",USA,phone,0.141
+CUST_0057,Sarah Lopez,sarah.lopez@company.com,(772) 866 788,1973-07-09,2021-07-22,individual,,,"Rue 327, City_28, 89452",Brazil,email,0.234
+CUST_0058,Sarah Hernandez,sarah.hernandez@gmail.com,(766) 518 219,1962-07-17,2015-07-05,company,GreenFleet 127,,"Oak Ave 121, City_100, 60459",Brazil,sms,0.371
+CUST_0059,John Wilson,john.wilson@yahoo.com,+351 776-479-37,1989-10-11,2019-12-27,company,GreenFleet 26,TAX485178,"Rue 279, City_16, 53184",China,email,0.276
+CUST_0060,Robert Miller,robert.miller@gmail.com,+44633802434,2000-08-26,2017-04-20,individual,,,"Pine Rd 284, City_151, 29305",UK,phone,0.813
+CUST_0061,John Martin,,+49745012983,1972-06-27,2023-12-15,individual,,,"Main St 339, City_34, 2947",Brazil,phone,0.358
+CUST_0062,David Smith,david.smith@byd-dealers.co,720332961,1982-06-25,2020-10-03,individual,,,"Pine Rd 232, City_158, 6683",China,whatsapp,0.727
+CUST_0063,James Johnson,james.johnson@byd-dealers.co,619727512,1957-04-01,2018-08-12,individual,,,"Oak Ave 34, City_71, 82830",USA,whatsapp,0.633
+CUST_0064,Karen Thomas,karen.thomas@byd-dealers.co,+33715446020,1990-07-06,2024-12-16,individual,,,"Via 174, City_103, 55524",USA,whatsapp,0.73
+CUST_0065,David Rodriguez,david.rodriguez@byd-dealers.co,+33 710-198-57,1961-09-03,2021-03-28,individual,,,"Rue 288, City_172, 17021",Spain,sms,0.411
+CUST_0066,Elizabeth Martin,elizabeth.martin@yahoo.com,+86629049651,1981-05-30,2024-06-24,individual,,,"Avenida 59, City_147, 30643",Brazil,email,0.807
+CUST_0067,William Smith,william.smith@company.com,+44 646-990-28,2000-10-22,2022-05-16,individual,,,"Main St 73, City_24, 98794",USA,sms,0.53
+CUST_0068,Joseph Hernandez,joseph.hernandez@company.com,+55 613-259-30,2017-09-07,2021-12-05,individual,,,"Avenida 42, City_114, 87761",USA,sms,0.424
+CUST_0069,William Miller,william.miller@byd-dealers.co,741447797,2009-11-07,2018-06-17,individual,,,"Main St 203, City_2, 27794",Germany,phone,0.301
+CUST_0070,William Martinez,WILLIAM.MARTINEZ@BYD-DEALERS.CO,+1734288150,2000-02-16,2024-05-06,individual,,,"High St 182, City_102, 98260",China,email,0.042
+CUST_0071,Robert Hernandez,robert.hernandez@byd-dealers.co,+1 683-275-89,1991-04-12,2024-04-30,individual,,,"High St 186, City_112, 14875",Mexico,sms,0.243
+CUST_0072,Robert Gonzalez,robert.gonzalez@hotmail.com,+49 730-748-24,1997-08-08,2020-09-19,individual,,,"Rue 179, City_187, 85599",France,phone,0.815
+CUST_0073,John Rodriguez,john.rodriguez@gmail.com,751326590,2018-03-04,2021-07-01,individual,,,"Rue 290, City_161, 42436",China,email,0.151
+CUST_0074,Joseph Martinez,joseph.martinez@company.com,721309705,1953-05-17,2015-08-22,individual,,,"High St 147, City_166, 12835",China,sms,0.615
+CUST_0075,Charles Moore,charles.moore@gmail.com,+55686309183,2004-04-11,2020-05-02,individual,,,"Via 32, City_27, 46015",Mexico,email,0.982
+CUST_0076,Jennifer Johnson,jennifer.johnson@byd-dealers.co,+55697683114,1983-06-14,2025-04-17,individual,,,"Rue 210, City_174, 79366",France,whatsapp,0.052
+CUST_0077,David Brown,david.brown@company.com,+55689486191,1957-04-24,2021-07-14,individual,,,"Avenida 180, City_168, 92551",Brazil,phone,0.662
+CUST_0078,Robert Martinez,robert.martinez@company.com,+52 765-786-64,1995-08-15,2019-01-22,individual,,,"Oak Ave 159, City_55, 45791",Italy,sms,0.948
+CUST_0079,Linda Jones,linda.jones@gmail.com,+52 769-444-89,1961-10-04,2021-09-12,individual,,,"Oak Ave 84, City_178, 82885",China,phone,0.809
+CUST_0080,Mary Wilson,mary.wilson@byd-dealers.co,+86743347527,1971-06-17,2018-06-21,company,TransGlobal 50,TAX698128,"Via 226, City_197, 37932",Germany,sms,0.778
+CUST_0081,Michael Martin,michael.martin@byd-dealers.co,+52 782-966-76,1961-03-09,2018-03-13,individual,,,"Avenida 83, City_116, 68286",France,sms,0.147
+CUST_0082,Linda Anderson,linda.anderson@byd-dealers.co,(660) 495 183,1983-08-21,2017-07-08,individual,,,"Rue 51, City_38, 19035",Germany,sms,0.038
+CUST_0083,Jessica Anderson,jessica.anderson@gmail.com,629846495,1975-11-06,2017-08-31,individual,,,"Pine Rd 25, City_108, 84748",France,sms,0.794
+CUST_0084,Patricia Taylor,PATRICIA.TAYLOR@YAHOO.COM,(709) 101 729,1981-08-27,2017-09-12,individual,,,"High St 96, City_135, 48265",USA,email,0.068
+CUST_0085,Jessica Johnson,jessica.johnson@company.com,+44 688-346-94,2006-05-13,2016-02-29,individual,,,"Oak Ave 171, City_12, 47176",China,phone,0.546
+CUST_0086,Jessica Garcia,jessica.garcia@byd-dealers.co,+39 651-142-50,1977-10-26,2020-10-12,individual,,,"Via 279, City_65, 5799",Portugal,phone,0.753
+CUST_0087,Barbara Johnson,barbara.johnson@gmail.com,799530142,1989-06-14,2025-01-12,company,GreenFleet 48,TAX621691,"Avenida 189, City_22, 96300",Brazil,sms,0.424
+CUST_0088,Jennifer Moore,jennifer.moore@company.com,761765011,2014-05-21,2019-10-12,individual,,,"Rue 228, City_115, 6551",Brazil,whatsapp,0.727
+CUST_0089,Susan Rodriguez,susan.rodriguez@gmail.com,(731) 920 867,2010-12-14,2016-10-17,company,MobileSolutions 156,TAX559457,"Oak Ave 18, City_18, 31932",UK,whatsapp,0.779
+CUST_0090,Richard Jackson,,(695) 554 881,1956-11-24,2021-06-08,individual,,,"Strasse 188, City_81, 86139",Spain,email,0.279
+CUST_0091,Jennifer Taylor,jennifer.taylor@gmail.com,657598308,2004-11-22,2018-03-15,individual,,,"Pine Rd 252, City_32, 18790",Germany,sms,0.853
+CUST_0092,Joseph Williams,joseph.williams@company.com,(676) 971 261,2013-11-10,2022-12-16,company,MobileSolutions 93,TAX227257,"Oak Ave 103, City_61, 65752",China,whatsapp,0.026
+CUST_0093,Sarah Jones,sarah.jones@company.com,709906474,2001-07-30,2015-10-30,individual,,,"High St 163, City_116, 62057",Germany,whatsapp,0.68
+CUST_0094,Sarah Jackson,sarah.jackson@byd-dealers.co,+34 732-256-48,1964-10-09,2016-10-25,individual,,,"Rue 116, City_133, 38230",Italy,whatsapp,0.846
+CUST_0095,Sarah Rodriguez,sarah.rodriguez@yahoo.com,+49645956316,2009-02-05,2022-01-01,individual,,,"Rue 310, City_145, 6399",France,email,0.825
+CUST_0096,Mary Jackson,mary.jackson@yahoo.com,768353057,1998-12-12,2018-04-01,individual,,,"Via 155, City_63, 90783",France,sms,0.406
+CUST_0097,Mary Garcia,mary.garcia@hotmail.com,(783) 426 851,1980-12-26,2019-06-22,individual,,,"High St 190, City_82, 32685",China,whatsapp,0.466
+CUST_0098,Linda Jones,linda.jones@byd-dealers.co,+1642869051,1979-05-18,2021-06-24,individual,,,"Oak Ave 98, City_128, 68466",China,whatsapp,0.467
+CUST_0099,James Williams,james.williams@hotmail.com,+44 612-388-73,2003-08-10,2024-11-23,individual,,,"Via 345, City_74, 71345",USA,email,0.008
+CUST_0100,John Rodriguez,john.rodriguez@company.com,+34697314234,1999-08-20,2018-03-28,individual,,,"Via 259, City_196, 73070",Germany,email,0.28
+CUST_0101,Patricia Gonzalez,patricia.gonzalez@yahoo.com,+49761722417,1995-09-04,2019-07-03,individual,,,"Main St 24, City_36, 94531",Mexico,sms,0.333
+CUST_0102,Joseph Jones,joseph.jones@company.com,+44705482942,2005-04-23,2023-04-17,individual,,,"Rue 304, City_130, 67809",China,whatsapp,0.532
+CUST_0103,James Lopez,james.lopez@byd-dealers.co,671277782,2008-10-25,2023-10-12,company,Midas 148,TAX153849,"Via 299, City_44, 69712",Germany,sms,0.629
+CUST_0104,Linda Johnson,linda.johnson@hotmail.com,,1978-02-22,2019-09-12,individual,,,"Strasse 105, City_129, 81147",Germany,email,0.921
+CUST_0105,Thomas Miller,thomas.miller@byd-dealers.co,+44723389988,1997-10-30,2018-11-03,individual,,,"Avenida 347, City_157, 64462",Portugal,phone,0.192
+CUST_0106,Sarah Martinez,sarah.martinez@company.com,685104976,1993-01-17,2018-11-29,individual,,,"Avenida 141, City_32, 76166",USA,sms,0.677
+CUST_0107,Barbara Jones,barbara.jones@gmail.com,(791) 590 319,1968-02-17,2024-04-14,individual,,,"Avenida 288, City_36, 15316",Italy,phone,0.616
+CUST_0108,Mary Thomas,mary.thomas@gmail.com,+86 774-889-27,1950-06-19,2021-03-04,company,MobileSolutions 105,TAX598807,"Pine Rd 245, City_194, 38649",France,email,0.321
+CUST_0109,Charles Davis,charles.davis@gmail.com,647187920,1953-04-05,2024-05-18,individual,,,"Oak Ave 254, City_192, 38941",Portugal,email,0.877
+CUST_0110,Charles Martin,charles.martin@company.com,636024022,1995-03-28,2020-04-01,individual,,,"Rue 58, City_42, 96829",Germany,whatsapp,0.459
+CUST_0111,James Hernandez,james.hernandez@hotmail.com,738319599,1979-06-03,2015-12-22,individual,,,"Oak Ave 49, City_36, 63580",Spain,phone,0.324
+CUST_0112,William Gonzalez,william.gonzalez@company.com,+55 666-769-56,2012-02-25,2017-08-25,individual,,,"Via 61, City_79, 21934",France,whatsapp,0.405
+CUST_0113,Elizabeth Lopez,elizabeth.lopez@hotmail.com,(706) 818 662,1992-03-29,2023-06-30,individual,,,"Pine Rd 341, City_196, 33435",Mexico,email,0.68
+CUST_0114,Joseph Thomas,joseph.thomas@yahoo.com,+52753733435,1998-02-23,2016-09-05,individual,,,"Via 267, City_30, 90167",France,sms,0.205
+CUST_0115,Thomas Anderson,thomas.anderson@yahoo.com,+55 743-573-96,1977-08-25,2023-02-10,individual,,,"Main St 131, City_191, 29560",USA,email,0.578
+CUST_0116,Barbara Williams,barbara.williams@gmail.com,+86 673-518-33,1962-02-24,2023-08-03,individual,,,"Strasse 331, City_96, 51132",USA,sms,0.449
+CUST_0117,Robert Moore,robert.moore@gmail.com,741960089,1961-06-04,2023-03-01,company,AutoCorp 194,,"Via 153, City_173, 95253",Italy,sms,0.544
+CUST_0118,Linda Anderson,linda.anderson@gmail.com,+1 661-311-18,1959-01-20,2021-08-29,individual,,,"Main St 307, City_63, 98064",Italy,sms,0.044
+CUST_0119,Sarah Miller,sarah.miller@hotmail.com,+351796365229,2001-09-07,2018-07-30,individual,,,"Rue 345, City_61, 40552",USA,phone,0.876
+CUST_0120,Elizabeth Rodriguez,,749210027,1994-06-19,2015-07-12,company,TransGlobal 135,TAX536548,"Oak Ave 210, City_77, 50343",Italy,sms,0.184
+CUST_0121,Linda Martinez,linda.martinez@byd-dealers.co,711805478,1999-12-31,2020-12-10,individual,,,"Avenida 125, City_53, 44288",UK,sms,0.647
+CUST_0122,Robert Moore,robert.moore@company.com,+55 618-292-85,2014-12-25,2022-07-13,individual,,,"Pine Rd 246, City_86, 40739",Italy,email,0.957
+CUST_0123,Michael Brown,michael.brown@hotmail.com,664244914,1999-07-13,2018-08-10,individual,,,"Via 195, City_137, 86029",UK,whatsapp,0.359
+CUST_0124,Thomas Taylor,thomas.taylor@byd-dealers.co,+44699510345,1978-01-27,2019-08-23,individual,,,"Oak Ave 114, City_5, 35180",Portugal,sms,0.553
+CUST_0125,John Miller,john.miller@hotmail.com,(795) 941 600,2014-11-30,2022-03-13,individual,,,"Oak Ave 236, City_188, 47160",Germany,sms,0.169
+CUST_0126,Sarah Johnson,sarah.johnson@gmail.com,+34 705-240-90,1970-10-06,2015-10-06,individual,,,"Pine Rd 5, City_130, 60770",China,sms,0.373
+CUST_0127,James Smith,james.smith@gmail.com,(604) 614 932,2012-08-10,2022-07-23,individual,,,"High St 92, City_25, 69732",Brazil,phone,0.149
+CUST_0128,Thomas Rodriguez,thomas.rodriguez@byd-dealers.co,751666619,1971-10-27,2022-10-26,individual,,,"Main St 42, City_24, 54120",Spain,sms,0.379
+CUST_0129,James Garcia,james.garcia@company.com,+33 658-316-98,2000-11-06,2020-05-01,individual,,,"Avenida 39, City_140, 74860",UK,phone,0.658
+CUST_0130,James Miller,james.miller@byd-dealers.co,+351751386377,1971-07-29,2021-05-10,individual,,,"Rue 200, City_99, 97959",Mexico,email,0.14
+CUST_0131,Barbara Johnson,barbara.johnson@gmail.com,687611064,1952-08-28,2022-02-10,individual,,,"Via 231, City_59, 47636",USA,sms,0.553
+CUST_0132,Jennifer Jackson,jennifer.jackson@yahoo.com,+39 621-374-29,1984-02-03,2022-12-25,individual,,,"Strasse 79, City_82, 48277",Portugal,email,0.107
+CUST_0133,Joseph Lopez,joseph.lopez@gmail.com,627727484,1952-05-10,2016-01-03,individual,,,"Rue 48, City_99, 2617",France,sms,0.292
+CUST_0134,Sarah Davis,sarah.davis@byd-dealers.co,(668) 604 249,1955-09-05,2016-11-15,individual,,,"Avenida 216, City_124, 11082",China,phone,0.361
+CUST_0135,Karen Martin,karen.martin@company.com,,1985-07-02,2018-09-22,individual,,,"Rue 195, City_113, 44874",Portugal,phone,0.431
+CUST_0136,David Martin,david.martin@company.com,(674) 852 811,2006-10-12,2020-07-04,company,MobileSolutions 84,TAX956156,"Rue 202, City_30, 74905",Mexico,phone,0.2
+CUST_0137,James Anderson,james.anderson@company.com,780651062,1994-10-18,2016-07-24,individual,,,"Avenida 124, City_169, 21203",France,sms,0.715
+CUST_0138,Joseph Martin,joseph.martin@yahoo.com,+1 692-818-78,2003-04-11,2022-02-26,company,AutoCorp 197,TAX796982,"Oak Ave 182, City_166, 81304",UK,sms,0.044
+CUST_0139,Susan Brown,,+52719662769,1983-07-26,2019-05-22,individual,,,"Oak Ave 348, City_89, 4219",USA,whatsapp,0.483
+CUST_0140,Robert Brown,robert.brown@company.com,+86739885696,1993-04-29,2018-11-27,individual,,,"Via 225, City_82, 9804",Spain,email,0.3
+CUST_0141,David Brown,david.brown@hotmail.com,+52688849359,2000-03-24,2019-10-13,company,MobileSolutions 104,TAX295440,"Strasse 328, City_102, 4826",China,phone,0.737
+CUST_0142,Charles Wilson,charles.wilson@hotmail.com,+33 737-291-56,1979-03-31,2017-03-18,individual,,,"Via 135, City_136, 84769",Brazil,sms,0.313
+CUST_0143,Richard Jackson,richard.jackson@byd-dealers.co,+351 772-237-50,1960-07-29,2017-09-04,individual,,,"Rue 94, City_178, 19528",Brazil,sms,0.511
+CUST_0144,John Jackson,john.jackson@yahoo.com,+49731437281,1975-11-30,2016-07-28,individual,,,"Main St 231, City_92, 2256",USA,phone,0.485
+CUST_0145,Sarah Thomas,sarah.thomas@byd-dealers.co,644896766,1957-06-01,2021-05-04,individual,,,"Avenida 113, City_9, 37025",Germany,whatsapp,0.225
+CUST_0146,Joseph Jackson,joseph.jackson@yahoo.com,+55 668-893-79,1982-11-30,2021-01-29,individual,,,"Via 22, City_140, 29644",Italy,email,0.99
+CUST_0147,Elizabeth Johnson,elizabeth.johnson@gmail.com,+33656338741,2016-03-05,2021-08-05,individual,,,"Strasse 313, City_43, 81760",Italy,phone,0.139
+CUST_0148,Mary Jackson,mary.jackson@yahoo.com,(746) 373 978,1996-02-25,2025-02-04,individual,,,"Oak Ave 49, City_193, 54948",Germany,whatsapp,0.919
+CUST_0149,John Davis,john.davis@hotmail.com,638163907,2001-10-21,2022-02-03,individual,,,"Strasse 213, City_116, 10898",USA,email,0.634
+CUST_0150,Thomas Rodriguez,thomas.rodriguez@byd-dealers.co,+44 798-967-21,2015-07-30,2020-02-21,individual,,,"High St 184, City_137, 53129",Italy,sms,0.218
+CUST_0151,Jessica Rodriguez,jessica.rodriguez@yahoo.com,692271901,2011-03-27,2023-07-20,individual,,,"Via 51, City_5, 17284",China,phone,0.929
+CUST_0152,Joseph Smith,joseph.smith@hotmail.com,+351673556539,1958-05-17,2022-05-05,individual,,,"Rue 43, City_171, 86054",Portugal,sms,0.166
+CUST_0153,Linda Wilson,linda.wilson@gmail.com,+33759364627,1970-04-17,2020-10-28,individual,,,"Main St 5, City_179, 46032",Germany,sms,0.817
+CUST_0154,Jessica Williams,jessica.williams@gmail.com,(635) 491 892,2017-07-27,2024-10-21,individual,,,"Oak Ave 347, City_18, 70534",China,phone,0.563
+CUST_0155,Barbara Miller,barbara.miller@byd-dealers.co,+86623270140,1959-01-06,2016-07-27,individual,,,"Strasse 302, City_90, 57280",Italy,phone,0.315
+CUST_0156,William Williams,william.williams@yahoo.com,(652) 630 721,1995-09-18,2017-02-11,individual,,,"Main St 152, City_62, 65865",China,phone,0.386
+CUST_0157,Karen Williams,karen.williams@company.com,752573449,1987-10-04,2019-02-05,individual,,,"Via 89, City_198, 10567",Spain,email,0.017
+CUST_0158,William Miller,,(760) 829 613,1987-04-09,2019-10-01,individual,,,"Oak Ave 43, City_72, 11957",Germany,phone,0.31
+CUST_0159,Sarah Hernandez,sarah.hernandez@gmail.com,+1615544009,1971-12-08,2015-12-20,company,AutoCorp 117,TAX157701,"Oak Ave 159, City_31, 2660",Germany,email,0.708
+CUST_0160,Jessica Lopez,jessica.lopez@company.com,(787) 220 889,1952-08-19,2018-10-04,individual,,,"High St 140, City_68, 94365",China,email,0.975
+CUST_0161,Joseph Thomas,joseph.thomas@yahoo.com,(797) 205 687,2010-06-24,2023-02-08,individual,,,"Main St 261, City_12, 2610",UK,sms,0.245
+CUST_0162,Richard Jones,richard.jones@gmail.com,+1686383070,1972-04-10,2019-09-01,company,GreenFleet 70,TAX699298,"High St 191, City_129, 89254",Italy,phone,0.902
+CUST_0163,Thomas Johnson,thomas.johnson@byd-dealers.co,(622) 666 567,1950-09-19,2019-02-20,individual,,,"Avenida 289, City_190, 82620",Brazil,whatsapp,0.243
+CUST_0164,Jessica Miller,jessica.miller@hotmail.com,+1 659-654-54,2007-01-20,2024-05-31,individual,,,"Rue 5, City_1, 87154",France,whatsapp,0.376
+CUST_0165,Michael Thomas,michael.thomas@gmail.com,(623) 144 337,1996-08-18,2019-08-19,individual,,,"Via 191, City_192, 12128",USA,phone,0.581
+CUST_0166,Robert Jackson,robert.jackson@hotmail.com,(700) 817 951,2015-12-22,2018-08-29,individual,,,"Pine Rd 140, City_20, 27569",Germany,email,0.136
+CUST_0167,Patricia Garcia,patricia.garcia@gmail.com,682760722,1991-07-27,2017-12-21,company,AutoCorp 41,TAX418992,"Main St 309, City_56, 43964",UK,phone,0.148
+CUST_0168,Richard Thomas,,+49 703-975-67,1999-11-17,2023-05-23,individual,,,"Via 49, City_27, 19322",Italy,email,0.121
+CUST_0169,John Miller,john.miller@gmail.com,+351 605-166-35,2007-12-15,2019-12-22,individual,,,"Rue 48, City_32, 6596",Germany,email,0.942
+CUST_0170,Charles Wilson,charles.wilson@gmail.com,+1695010919,1969-04-06,2025-03-09,individual,,,"Via 144, City_39, 5541",Portugal,phone,0.614
+CUST_0171,Jessica Wilson,jessica.wilson@gmail.com,653541546,2007-08-28,2024-12-02,individual,,,"Main St 128, City_98, 94502",UK,sms,0.359
+CUST_0172,Charles Thomas,charles.thomas@gmail.com,+39 799-387-17,1992-04-26,2020-12-08,individual,,,"Pine Rd 300, City_41, 14124",Portugal,phone,0.248
+CUST_0173,Sarah Johnson,sarah.johnson@yahoo.com,(644) 280 342,2003-02-27,2018-07-26,individual,,,"Main St 184, City_181, 92823",Brazil,phone,0.352
+CUST_0174,Michael Taylor,michael.taylor@gmail.com,+39605349379,1997-03-25,2020-05-11,individual,,,"Pine Rd 315, City_34, 45663",Spain,whatsapp,0.717
+CUST_0175,James Jones,james.jones@gmail.com,+44 695-821-94,1985-06-28,2021-07-28,individual,,,"Rue 155, City_35, 21644",China,sms,0.732
+CUST_0176,David Garcia,david.garcia@yahoo.com,+39701571711,1977-07-11,2023-03-26,individual,,,"Oak Ave 66, City_187, 1235",Brazil,sms,0.949
+CUST_0177,Mary Garcia,mary.garcia@yahoo.com,+55 727-244-52,2016-11-13,2015-11-15,individual,,,"Oak Ave 164, City_163, 12629",China,whatsapp,0.822
+CUST_0178,James Rodriguez,james.rodriguez@company.com,+33 612-495-66,2015-09-22,2019-09-15,company,TransGlobal 127,TAX468292,"Strasse 280, City_26, 63847",Germany,phone,0.789
+CUST_0179,Joseph Williams,JOSEPH.WILLIAMS@GMAIL.COM,+33 687-274-58,1964-06-08,2023-03-18,individual,,,"Rue 48, City_153, 81431",USA,email,0.893
+CUST_0180,Jennifer Martin,jennifer.martin@gmail.com,787152315,1999-09-18,2023-02-05,company,Midas 68,TAX411847,"High St 122, City_13, 52498",Germany,sms,0.572
+CUST_0181,Mary Lopez,,653599797,1958-09-14,2015-04-16,individual,,,"Avenida 327, City_21, 63071",USA,whatsapp,0.844
+CUST_0182,Jessica Taylor,jessica.taylor@yahoo.com,699160505,1966-09-27,2019-12-31,individual,,,"Via 226, City_68, 30654",Germany,email,0.837
+CUST_0183,Patricia Williams,patricia.williams@byd-dealers.co,+55748606381,1955-06-22,2024-06-05,individual,,,"Strasse 268, City_138, 91055",Brazil,sms,0.867
+CUST_0184,Linda Taylor,linda.taylor@gmail.com,+52632287918,2017-12-06,2020-01-14,individual,,,"Pine Rd 86, City_50, 17539",USA,email,0.043
+CUST_0185,Michael Jones,michael.jones@gmail.com,748190919,1979-04-05,2024-08-09,individual,,,"Main St 235, City_180, 82665",France,sms,0.588
+CUST_0186,Susan Jones,susan.jones@gmail.com,+55 673-988-78,1980-11-06,2024-11-04,individual,,,"Via 197, City_147, 80817",Portugal,phone,0.473
+CUST_0187,Richard Jones,richard.jones@byd-dealers.co,+44613231445,2016-11-26,2020-04-30,company,GreenFleet 6,TAX932204,"Avenida 156, City_72, 65437",Italy,email,0.858
+CUST_0188,John Martinez,john.martinez@company.com,+1 648-552-37,1986-07-13,2023-04-23,individual,,,"Rue 265, City_15, 68537",Portugal,email,0.791
+CUST_0189,Thomas Gonzalez,thomas.gonzalez@yahoo.com,,1967-04-18,2024-10-24,individual,,,"Pine Rd 30, City_9, 60827",Italy,whatsapp,0.051
+CUST_0190,William Lopez,william.lopez@gmail.com,(725) 708 556,1965-12-07,2024-10-05,individual,,,"Rue 283, City_89, 22432",France,whatsapp,0.838
+CUST_0191,Elizabeth Smith,elizabeth.smith@yahoo.com,+39773779717,1970-03-13,2022-08-07,individual,,,"Strasse 334, City_132, 3628",China,email,0.865
+CUST_0192,John Garcia,JOHN.GARCIA@COMPANY.COM,(708) 485 972,1981-04-14,2020-02-24,individual,,,"Avenida 239, City_174, 69241",Brazil,sms,0.824
+CUST_0193,Patricia Smith,patricia.smith@company.com,(676) 800 210,1993-03-21,2015-09-19,individual,,,"Rue 142, City_71, 35229",Italy,whatsapp,0.656
+CUST_0194,John Thomas,john.thomas@yahoo.com,+44793617984,1952-04-14,2022-05-08,individual,,,"Avenida 152, City_108, 54031",Brazil,email,0.388
+CUST_0195,Charles Miller,charles.miller@yahoo.com,(729) 407 965,1965-04-02,2024-06-05,individual,,,"Oak Ave 286, City_76, 13793",Mexico,whatsapp,0.471
+CUST_0196,Jennifer Hernandez,jennifer.hernandez@hotmail.com,688937266,1983-05-07,2017-12-03,individual,,,"High St 238, City_121, 8035",China,email,0.866
+CUST_0197,Michael Thomas,michael.thomas@yahoo.com,+34636873704,1967-12-21,2018-11-04,individual,,,"Via 292, City_37, 42469",France,phone,0.862
+CUST_0198,Jessica Hernandez,jessica.hernandez@gmail.com,,1974-07-16,2017-05-07,individual,,,"Oak Ave 87, City_126, 12539",USA,sms,0.129
+CUST_0199,Richard Wilson,richard.wilson@gmail.com,+44 682-875-77,1967-02-05,2015-03-15,individual,,,"Pine Rd 321, City_58, 91901",Germany,whatsapp,0.877
+CUST_0200,Patricia Gonzalez,patricia.gonzalez@gmail.com,(716) 845 632,2003-07-03,2020-11-16,individual,,,"Rue 69, City_126, 48087",USA,phone,0.75
+CUST_0201,James Davis,james.davis@hotmail.com,+55633061043,1982-11-21,2022-12-22,individual,,,"Strasse 20, City_164, 34526",Brazil,email,0.771
+CUST_0202,Mary Brown,MARY.BROWN@GMAIL.COM,+1 740-358-70,2012-12-19,2016-09-19,individual,,,"Main St 323, City_78, 56164",Brazil,whatsapp,0.662
+CUST_0203,Karen Jones,karen.jones@yahoo.com,(629) 903 208,1994-08-27,2017-03-24,individual,,,"Pine Rd 135, City_92, 93200",Spain,phone,0.41
+CUST_0204,Sarah Taylor,sarah.taylor@byd-dealers.co,+34 771-191-24,2001-07-05,2022-07-03,individual,,,"High St 47, City_186, 95840",Italy,whatsapp,0.101
+CUST_0205,Joseph Martinez,joseph.martinez@hotmail.com,(773) 420 536,2016-04-04,2016-04-19,individual,,,"Main St 24, City_36, 87947",UK,whatsapp,0.647
+CUST_0206,Joseph Martin,joseph.martin@company.com,+49 702-509-68,1974-05-22,2024-05-16,individual,,,"Strasse 245, City_167, 22860",Germany,email,0.113
+CUST_0207,Patricia Wilson,patricia.wilson@yahoo.com,696260662,2004-11-05,2015-04-29,company,MobileSolutions 124,TAX218423,"Via 211, City_12, 9301",Spain,whatsapp,0.262
+CUST_0208,Thomas Jackson,thomas.jackson@company.com,+55 710-777-41,1993-03-27,2018-11-17,individual,,,"Strasse 329, City_39, 74183",Spain,email,0.892
+CUST_0209,Jennifer Thomas,jennifer.thomas@hotmail.com,(661) 438 384,1954-07-08,2020-09-07,individual,,,"Strasse 330, City_104, 31801",Brazil,sms,0.079
+CUST_0210,Joseph Williams,joseph.williams@gmail.com,+34 703-522-14,1999-12-26,2021-02-27,individual,,,"Avenida 47, City_131, 74706",UK,sms,0.207
+CUST_0211,Barbara Johnson,barbara.johnson@company.com,792376434,2008-12-16,2019-01-28,individual,,,"High St 59, City_195, 87364",UK,whatsapp,0.222
+CUST_0212,Elizabeth Moore,elizabeth.moore@gmail.com,+86792429597,2016-08-12,2023-02-03,individual,,,"Pine Rd 131, City_49, 16826",Italy,sms,0.93
+CUST_0213,Joseph Miller,joseph.miller@byd-dealers.co,+55 797-561-68,2009-01-27,2021-08-10,company,MobileSolutions 128,,"Strasse 25, City_150, 64298",Brazil,phone,0.924
+CUST_0214,Jennifer Jones,jennifer.jones@yahoo.com,712384460,2004-08-20,2025-04-09,individual,,,"Avenida 128, City_102, 45939",Germany,sms,0.97
+CUST_0215,John Wilson,john.wilson@yahoo.com,(782) 854 666,2006-10-02,2017-06-09,individual,,,"Avenida 320, City_176, 46258",Germany,phone,0.921
+CUST_0216,Thomas Moore,thomas.moore@gmail.com,756445867,2001-03-12,2022-06-25,individual,,,"Avenida 346, City_109, 2673",USA,email,0.523
+CUST_0217,John Johnson,john.johnson@hotmail.com,+351616651809,2011-12-16,2023-10-18,individual,,,"Main St 278, City_92, 60322",Mexico,phone,0.102
+CUST_0218,Richard Davis,richard.davis@company.com,704033409,1987-05-17,2023-11-03,company,GreenFleet 142,,"Pine Rd 129, City_159, 59073",Brazil,whatsapp,0.83
+CUST_0219,Sarah Martin,sarah.martin@hotmail.com,+49 647-277-75,1960-09-15,2019-03-26,individual,,,"Avenida 143, City_34, 22093",Spain,whatsapp,0.584
+CUST_0220,David Anderson,david.anderson@hotmail.com,+55 798-740-88,2009-05-19,2018-05-18,individual,,,"Rue 294, City_19, 93757",Germany,phone,0.318
+CUST_0221,Thomas Williams,thomas.williams@yahoo.com,(656) 318 779,1979-10-11,2018-09-18,individual,,,"Via 112, City_144, 99583",France,email,0.981
+CUST_0222,Barbara Anderson,barbara.anderson@yahoo.com,(697) 915 216,1984-08-14,2017-11-16,individual,,,"Main St 145, City_133, 50146",China,sms,0.514
+CUST_0223,Mary Martinez,mary.martinez@yahoo.com,+33744411518,1997-11-02,2015-01-31,individual,,,"Pine Rd 108, City_176, 56601",Mexico,phone,0.836
+CUST_0224,Susan Williams,susan.williams@byd-dealers.co,+34 618-155-32,1972-08-07,2021-04-04,individual,,,"Avenida 117, City_105, 51860",USA,sms,0.451
+CUST_0225,David Smith,david.smith@gmail.com,+55 793-863-84,1954-01-31,2022-11-10,individual,,,"High St 184, City_75, 90899",Portugal,email,0.301
+CUST_0226,Joseph Gonzalez,joseph.gonzalez@byd-dealers.co,+39704956267,1998-12-17,2018-04-23,company,MobileSolutions 77,TAX933635,"Rue 332, City_3, 73551",France,phone,0.875
+CUST_0227,Mary Smith,mary.smith@yahoo.com,+351799026229,2015-02-16,2018-11-09,individual,,,"Oak Ave 331, City_42, 25116",Italy,whatsapp,0.221
+CUST_0228,Patricia Garcia,patricia.garcia@gmail.com,773053497,1999-04-25,2015-10-27,individual,,,"Avenida 35, City_26, 26875",UK,sms,0.726
+CUST_0229,Barbara Jones,barbara.jones@company.com,(724) 561 436,2005-04-18,2022-05-24,individual,,,"Oak Ave 300, City_145, 75299",USA,whatsapp,0.364
+CUST_0230,Jennifer Smith,jennifer.smith@byd-dealers.co,+44782423414,2015-10-05,2018-09-20,company,TransGlobal 115,TAX420310,"High St 250, City_45, 85613",Germany,whatsapp,0.607
+CUST_0231,Sarah Miller,sarah.miller@gmail.com,+34 748-692-61,2002-12-08,2017-05-21,company,Midas 67,TAX665892,"Oak Ave 242, City_94, 52445",Germany,whatsapp,0.223
+CUST_0232,Joseph Thomas,joseph.thomas@yahoo.com,,1971-06-07,2024-07-05,company,Midas 176,TAX639111,"Via 72, City_41, 24480",China,phone,0.566
+CUST_0233,Barbara Johnson,barbara.johnson@gmail.com,+39 771-311-76,1982-05-30,2019-05-09,individual,,,"Main St 233, City_11, 86003",Portugal,whatsapp,0.324
+CUST_0234,Charles Moore,charles.moore@byd-dealers.co,(696) 328 628,1986-05-30,2018-12-16,individual,,,"Via 177, City_124, 80195",China,phone,0.007
+CUST_0235,Jennifer Davis,jennifer.davis@hotmail.com,(754) 834 936,1960-08-13,2022-05-31,individual,,,"High St 170, City_124, 89503",Brazil,phone,0.479
+CUST_0236,Jennifer Wilson,,+55636164710,2006-06-24,2020-09-30,individual,,,"Oak Ave 294, City_15, 22802",Mexico,phone,0.258
+CUST_0237,Richard Martin,richard.martin@company.com,762813054,1992-04-17,2024-09-22,individual,,,"Strasse 113, City_154, 19705",Brazil,phone,0.795
+CUST_0238,Thomas Rodriguez,thomas.rodriguez@byd-dealers.co,+33701525337,1984-07-31,2016-06-25,individual,,,"Strasse 104, City_39, 80365",Brazil,sms,0.096
+CUST_0239,Karen Johnson,karen.johnson@gmail.com,+49 798-794-93,1988-09-17,2020-11-08,individual,,,"Strasse 23, City_59, 64192",UK,sms,0.79
+CUST_0240,Charles Jackson,charles.jackson@byd-dealers.co,(753) 997 656,1986-08-30,2017-11-21,individual,,,"High St 4, City_134, 1942",UK,phone,0.375
+CUST_0241,Susan Lopez,susan.lopez@yahoo.com,751577513,1982-10-21,2021-11-11,individual,,,"Strasse 349, City_194, 27698",Germany,sms,0.413
+CUST_0242,Barbara Moore,barbara.moore@company.com,+1776974893,1960-09-07,2023-05-22,individual,,,"High St 83, City_55, 67629",Mexico,whatsapp,0.401
+CUST_0243,Karen Johnson,karen.johnson@gmail.com,761127158,1989-01-22,2015-12-28,individual,,,"Rue 114, City_21, 80826",USA,sms,0.038
+CUST_0244,Karen Thomas,karen.thomas@gmail.com,717835662,1950-12-17,2017-04-06,company,Midas 74,TAX922041,"Pine Rd 307, City_158, 23214",Italy,whatsapp,0.674
+CUST_0245,James Garcia,james.garcia@byd-dealers.co,757324696,1967-12-21,2020-10-21,individual,,,"High St 36, City_141, 38289",UK,whatsapp,0.726
+CUST_0246,William Davis,william.davis@byd-dealers.co,+351709289368,1995-06-02,2016-03-12,individual,,,"Avenida 258, City_88, 16336",Mexico,whatsapp,0.803
+CUST_0247,Charles Rodriguez,charles.rodriguez@yahoo.com,(798) 569 797,1991-05-02,2025-01-20,individual,,,"Via 15, City_30, 34792",Italy,phone,0.068
+CUST_0248,David Wilson,david.wilson@gmail.com,+351677118710,1958-05-06,2019-06-23,individual,,,"High St 176, City_142, 24394",Italy,whatsapp,0.477
+CUST_0249,Charles Rodriguez,charles.rodriguez@hotmail.com,+39797415236,1971-09-19,2024-10-14,individual,,,"Pine Rd 118, City_64, 82080",France,email,0.356
+CUST_0250,Robert Taylor,robert.taylor@yahoo.com,(758) 422 604,2001-07-17,2024-09-28,individual,,,"Avenida 94, City_102, 30110",Spain,phone,0.75
+CUST_0251,Thomas Wilson,thomas.wilson@yahoo.com,632311086,2012-08-23,2020-10-23,individual,,,"Main St 5, City_173, 28623",UK,email,0.379
+CUST_0252,Barbara Martin,barbara.martin@company.com,(693) 288 610,1988-01-13,2017-05-12,individual,,,"Rue 191, City_103, 37651",Brazil,phone,0.451
+CUST_0253,Linda Brown,linda.brown@yahoo.com,+1639149629,2016-04-04,2016-09-04,individual,,,"Oak Ave 5, City_108, 66483",China,whatsapp,0.134
+CUST_0254,Elizabeth Rodriguez,elizabeth.rodriguez@byd-dealers.co,+49 655-933-42,1992-10-02,2024-05-29,individual,,,"Rue 231, City_67, 48312",UK,whatsapp,0.36
+CUST_0255,James Wilson,james.wilson@yahoo.com,+55676399074,1981-11-10,2018-08-24,individual,,,"Via 250, City_21, 50947",Germany,sms,0.614
+CUST_0256,Jennifer Hernandez,jennifer.hernandez@byd-dealers.co,+33 641-451-39,1978-02-15,2018-07-21,individual,,,"Strasse 137, City_70, 59313",Brazil,whatsapp,0.781
+CUST_0257,Thomas Anderson,thomas.anderson@gmail.com,(790) 817 867,1957-03-08,2017-05-12,individual,,,"High St 53, City_17, 63021",USA,email,0.548
+CUST_0258,Thomas Williams,thomas.williams@gmail.com,(658) 353 855,1975-06-30,2019-12-21,individual,,,"Oak Ave 68, City_8, 5607",China,whatsapp,0.664
+CUST_0259,Joseph Moore,joseph.moore@hotmail.com,+52758599969,2003-08-12,2020-02-14,individual,,,"Strasse 326, City_135, 84858",UK,whatsapp,0.64
+CUST_0260,Jessica Moore,jessica.moore@company.com,+351681489735,1950-12-12,2015-01-01,individual,,,"Rue 70, City_74, 62498",China,sms,0.535
+CUST_0261,Elizabeth Smith,elizabeth.smith@yahoo.com,(648) 521 674,1989-03-20,2019-06-05,individual,,,"Strasse 331, City_97, 29913",Italy,sms,0.263
+CUST_0262,Thomas Martin,thomas.martin@company.com,(705) 292 973,1956-02-22,2017-01-17,individual,,,"Via 57, City_159, 60345",Italy,sms,0.272
+CUST_0263,David Smith,david.smith@gmail.com,(668) 228 832,1989-05-02,2023-02-26,individual,,,"Oak Ave 47, City_4, 65694",Portugal,sms,0.217
+CUST_0264,Jessica Lopez,jessica.lopez@company.com,+49 668-894-60,1956-05-28,2021-02-02,individual,,,"Avenida 99, City_98, 2653",USA,phone,0.122
+CUST_0265,Joseph Davis,JOSEPH.DAVIS@BYD-DEALERS.CO,+33726923141,1984-11-28,2022-08-23,company,GreenFleet 41,TAX144235,"High St 282, City_65, 64075",UK,phone,0.639
+CUST_0266,Mary Miller,mary.miller@byd-dealers.co,(749) 222 505,1971-10-23,2015-02-06,company,Midas 177,TAX725173,"Rue 80, City_198, 12728",France,sms,0.249
+CUST_0267,Karen Hernandez,karen.hernandez@gmail.com,+49 632-599-39,1978-06-01,2021-04-06,individual,,,"Via 178, City_188, 26292",UK,sms,0.021
+CUST_0268,John Rodriguez,john.rodriguez@byd-dealers.co,650942562,2000-11-03,2017-02-03,individual,,,"Via 166, City_71, 79470",France,phone,0.914
+CUST_0269,Thomas Jones,thomas.jones@yahoo.com,796939750,1966-08-24,2024-11-25,individual,,,"Pine Rd 187, City_83, 95503",Italy,sms,0.063
+CUST_0270,Thomas Taylor,thomas.taylor@company.com,+44 624-635-94,1955-12-25,2015-06-29,individual,,,"Oak Ave 67, City_9, 27486",France,phone,0.107
+CUST_0271,Mary Jackson,mary.jackson@byd-dealers.co,(612) 475 326,2004-05-12,2023-01-19,individual,,,"Via 107, City_21, 62349",UK,email,0.801
+CUST_0272,Sarah Wilson,sarah.wilson@gmail.com,+351 787-172-48,1956-12-28,2017-06-03,company,AutoCorp 26,TAX657487,"Pine Rd 198, City_50, 69969",Mexico,phone,0.657
+CUST_0273,Sarah Wilson,sarah.wilson@yahoo.com,627944775,1964-12-19,2023-11-20,individual,,,"Rue 206, City_169, 21732",UK,sms,0.534
+CUST_0274,David Moore,david.moore@company.com,(755) 346 676,1998-12-14,2017-05-26,individual,,,"Avenida 282, City_93, 60297",Spain,sms,0.447
+CUST_0275,Mary Martinez,mary.martinez@company.com,,1969-11-27,2017-05-29,company,AutoCorp 198,TAX823222,"Oak Ave 142, City_25, 5946",Germany,phone,0.46
+CUST_0276,William Lopez,william.lopez@company.com,752757204,1969-07-04,2023-03-27,individual,,,"Via 167, City_45, 64999",Brazil,email,0.826
+CUST_0277,Elizabeth Johnson,elizabeth.johnson@gmail.com,(711) 526 988,1960-10-24,2024-10-02,individual,,,"Main St 335, City_163, 83862",Mexico,whatsapp,0.382
+CUST_0278,Mary Hernandez,mary.hernandez@yahoo.com,+49 772-849-60,1989-12-23,2023-06-11,individual,,,"High St 259, City_57, 57614",Germany,sms,0.29
+CUST_0279,John Hernandez,john.hernandez@gmail.com,+351 702-613-65,2012-08-10,2016-06-18,individual,,,"Pine Rd 247, City_125, 52815",Mexico,phone,0.652
+CUST_0280,Karen Thomas,karen.thomas@byd-dealers.co,+55 628-787-62,1987-12-31,2019-02-05,individual,,,"Rue 165, City_153, 86905",Germany,whatsapp,0.024
+CUST_0281,Barbara Martin,barbara.martin@yahoo.com,+34653602591,2011-06-27,2019-03-12,individual,,,"High St 44, City_190, 8148",Portugal,phone,0.243
+CUST_0282,James Hernandez,james.hernandez@byd-dealers.co,+44798645722,1998-04-08,2017-05-17,individual,,,"Avenida 268, City_141, 64311",Spain,phone,0.623
+CUST_0283,Richard Jackson,richard.jackson@company.com,+351786972459,2005-06-10,2018-01-16,individual,,,"Main St 336, City_18, 51940",France,whatsapp,0.66
+CUST_0284,James Martinez,james.martinez@hotmail.com,+52 680-596-86,1997-09-09,2015-12-27,individual,,,"Via 257, City_144, 94384",Mexico,phone,0.021
+CUST_0285,Elizabeth Hernandez,elizabeth.hernandez@gmail.com,(760) 409 341,1994-12-21,2018-02-03,individual,,,"Avenida 321, City_100, 4862",Italy,whatsapp,0.944
+CUST_0286,John Hernandez,john.hernandez@gmail.com,+52712027064,1971-07-26,2021-06-04,individual,,,"Rue 160, City_115, 72071",Brazil,phone,0.132
+CUST_0287,Sarah Miller,sarah.miller@yahoo.com,+1776155868,2000-09-03,2025-04-14,individual,,,"High St 35, City_48, 42628",Spain,phone,0.84
+CUST_0288,David Wilson,david.wilson@company.com,+39 633-289-13,2018-05-27,2021-11-11,individual,,,"Pine Rd 311, City_153, 31432",UK,email,0.231
+CUST_0289,Robert Taylor,robert.taylor@byd-dealers.co,+44704008078,1994-02-02,2020-04-24,individual,,,"Pine Rd 99, City_9, 54554",Portugal,email,0.765
+CUST_0290,Susan Davis,susan.davis@hotmail.com,784646739,1979-02-24,2024-09-20,individual,,,"Strasse 127, City_104, 6482",UK,sms,0.608
+CUST_0291,Richard Martin,richard.martin@yahoo.com,+34 715-567-15,1972-01-17,2020-10-25,individual,,,"Strasse 21, City_133, 83660",Portugal,phone,0.963
+CUST_0292,Joseph Gonzalez,joseph.gonzalez@company.com,(756) 155 806,1996-05-19,2025-02-18,individual,,,"Via 331, City_24, 95718",Brazil,phone,0.501
+CUST_0293,Sarah Jones,sarah.jones@gmail.com,+55722053094,1958-02-03,2017-10-21,individual,,,"Oak Ave 333, City_184, 97110",China,email,0.124
+CUST_0294,Barbara Williams,barbara.williams@yahoo.com,747732349,1984-02-23,2015-06-29,individual,,,"Oak Ave 172, City_42, 19953",USA,email,0.179
+CUST_0295,Elizabeth Martinez,elizabeth.martinez@company.com,+33654452590,1950-04-26,2021-12-25,individual,,,"Via 7, City_128, 66358",Brazil,email,0.544
+CUST_0296,Jessica Davis,jessica.davis@byd-dealers.co,+33 662-660-45,2005-08-08,2022-01-18,individual,,,"Main St 107, City_48, 20432",Spain,whatsapp,0.055
+CUST_0297,John Johnson,john.johnson@company.com,+33 627-526-32,1964-06-22,2022-07-15,individual,,,"Oak Ave 339, City_117, 99216",France,email,0.579
+CUST_0298,Elizabeth Hernandez,elizabeth.hernandez@gmail.com,+52 674-582-27,1960-12-12,2022-10-16,company,GreenFleet 135,TAX320038,"Main St 108, City_28, 75890",China,email,0.73
+CUST_0299,Karen Martinez,karen.martinez@company.com,(633) 729 676,1994-07-14,2020-10-29,individual,,,"Via 255, City_47, 80876",Italy,whatsapp,0.233
+CUST_0300,James Brown,,+33765170480,1987-03-14,2019-08-23,individual,,,"Pine Rd 180, City_3, 84967",Portugal,whatsapp,0.201
+CUST_0301,Robert Martinez,robert.martinez@gmail.com,(701) 841 682,2005-04-06,2015-04-30,individual,,,"Rue 100, City_87, 89142",Spain,sms,0.479
+CUST_0302,John Taylor,john.taylor@yahoo.com,799336048,1955-01-10,2024-05-13,individual,,,"Rue 290, City_143, 71239",UK,whatsapp,0.019
+CUST_0303,Robert Jones,ROBERT.JONES@BYD-DEALERS.CO,650299143,2003-05-26,2016-04-23,company,GreenFleet 181,TAX844321,"Avenida 17, City_106, 12376",UK,phone,0.497
+CUST_0304,Joseph Martinez,joseph.martinez@gmail.com,+34624858229,1989-10-24,2020-09-03,individual,,,"Oak Ave 248, City_49, 45579",UK,whatsapp,0.924
+CUST_0305,John Brown,john.brown@hotmail.com,704042418,2014-01-10,2024-09-12,individual,,,"Avenida 3, City_12, 91053",UK,email,0.848
+CUST_0306,Joseph Johnson,joseph.johnson@company.com,,2018-01-18,2018-07-02,individual,,,"Rue 108, City_52, 26237",China,whatsapp,0.287
+CUST_0307,Patricia Rodriguez,patricia.rodriguez@gmail.com,+52 652-655-54,1999-04-15,2018-07-28,individual,,,"Pine Rd 146, City_44, 10337",Mexico,whatsapp,0.311
+CUST_0308,Joseph Johnson,joseph.johnson@gmail.com,+34 709-501-32,2013-03-21,2021-09-07,company,TransGlobal 158,TAX448475,"High St 102, City_194, 62039",China,email,0.568
+CUST_0309,Patricia Anderson,patricia.anderson@byd-dealers.co,+39765609131,1973-02-24,2025-03-28,individual,,,"Rue 94, City_84, 60412",China,email,0.488
+CUST_0310,Patricia Lopez,patricia.lopez@company.com,+55736351700,1959-03-27,2019-07-20,individual,,,"Rue 55, City_143, 86124",Mexico,whatsapp,0.071
+CUST_0311,Joseph Gonzalez,joseph.gonzalez@hotmail.com,617732828,1980-07-26,2017-05-02,individual,,,"Strasse 303, City_112, 75345",Germany,phone,0.787
+CUST_0312,Robert Jackson,robert.jackson@yahoo.com,+52 713-280-49,1986-05-29,2015-10-13,individual,,,"Strasse 306, City_84, 65788",France,email,0.645
+CUST_0313,Michael Jones,michael.jones@gmail.com,742607899,1976-02-25,2019-05-17,individual,,,"Pine Rd 229, City_53, 90327",Brazil,whatsapp,0.877
+CUST_0314,Elizabeth Wilson,elizabeth.wilson@gmail.com,634240471,1976-05-23,2015-09-13,individual,,,"Main St 282, City_1, 93190",France,whatsapp,0.56
+CUST_0315,Elizabeth Smith,elizabeth.smith@byd-dealers.co,702425586,1989-01-16,2021-02-10,individual,,,"Via 89, City_36, 25671",USA,whatsapp,0.555
+CUST_0316,John Martinez,john.martinez@hotmail.com,,2008-03-03,2015-03-06,individual,,,"Strasse 250, City_35, 12097",China,sms,0.137
+CUST_0317,Karen Wilson,karen.wilson@byd-dealers.co,695377058,1970-04-03,2017-01-31,individual,,,"Via 4, City_188, 32031",USA,whatsapp,0.712
+CUST_0318,Sarah Jackson,sarah.jackson@yahoo.com,+44 748-593-98,1957-03-08,2016-08-04,individual,,,"Avenida 270, City_120, 68757",Italy,email,0.078
+CUST_0319,Jessica Williams,jessica.williams@yahoo.com,(736) 897 111,1992-01-24,2020-02-03,individual,,,"Rue 241, City_108, 47257",Portugal,whatsapp,0.961
+CUST_0320,Jennifer Johnson,jennifer.johnson@company.com,(615) 744 584,2001-11-13,2016-11-23,individual,,,"Avenida 337, City_189, 82830",France,sms,0.027
+CUST_0321,John Thomas,john.thomas@company.com,(665) 114 859,1960-01-04,2021-10-09,individual,,,"Oak Ave 303, City_169, 59543",Portugal,phone,0.37
+CUST_0322,Linda Taylor,linda.taylor@gmail.com,+33759865148,1963-10-31,2024-05-23,individual,,,"Strasse 212, City_61, 87594",Italy,phone,0.44
+CUST_0323,Charles Lopez,,+33 642-575-61,1992-09-22,2018-05-19,individual,,,"Pine Rd 273, City_98, 90589",Portugal,sms,0.706
+CUST_0324,John Thomas,JOHN.THOMAS@BYD-DEALERS.CO,+44 624-644-91,1981-09-29,2024-06-20,individual,,,"Avenida 334, City_86, 36432",Portugal,email,0.267
+CUST_0325,Charles Gonzalez,charles.gonzalez@hotmail.com,+55739573638,1980-04-09,2022-08-07,individual,,,"Rue 93, City_141, 2386",Spain,email,0.673
+CUST_0326,Susan Brown,susan.brown@company.com,(649) 134 124,2005-07-27,2016-01-12,individual,,,"Pine Rd 305, City_154, 84634",France,email,0.122
+CUST_0327,Karen Jones,karen.jones@yahoo.com,+49 778-288-42,1976-06-05,2020-03-27,individual,,,"Via 39, City_71, 56965",Portugal,whatsapp,0.692
+CUST_0328,Jennifer Williams,jennifer.williams@byd-dealers.co,(667) 282 551,1956-03-24,2020-07-07,company,MobileSolutions 157,TAX776838,"High St 252, City_37, 71861",Brazil,phone,0.769
+CUST_0329,Patricia Anderson,patricia.anderson@gmail.com,605037134,1994-08-26,2016-09-01,individual,,,"Main St 1, City_171, 52181",USA,whatsapp,0.266
+CUST_0330,Charles Smith,charles.smith@byd-dealers.co,+1 738-331-10,1984-06-27,2022-09-24,individual,,,"High St 247, City_146, 71163",UK,whatsapp,0.935
+CUST_0331,Elizabeth Gonzalez,,(736) 973 448,1957-03-21,2024-06-07,individual,,,"Pine Rd 149, City_46, 73676",Italy,sms,0.039
+CUST_0332,Elizabeth Gonzalez,elizabeth.gonzalez@company.com,+86637565650,1953-03-15,2017-03-01,individual,,,"Pine Rd 304, City_126, 51956",China,whatsapp,0.063
+CUST_0333,Sarah Anderson,SARAH.ANDERSON@COMPANY.COM,631725611,1968-12-28,2024-01-19,individual,,,"Via 268, City_174, 71328",France,phone,0.149
+CUST_0334,Mary Jones,MARY.JONES@YAHOO.COM,+49 644-747-16,1977-07-28,2024-03-15,individual,,,"Oak Ave 234, City_152, 9383",France,email,0.818
+CUST_0335,Jessica Martin,jessica.martin@hotmail.com,(630) 800 689,1998-12-22,2016-07-16,individual,,,"Main St 110, City_152, 23734",Portugal,email,0.336
+CUST_0336,John Wilson,john.wilson@hotmail.com,+55 634-202-90,2004-12-11,2019-03-21,individual,,,"Via 9, City_21, 1832",Brazil,email,0.007
+CUST_0337,Elizabeth Wilson,elizabeth.wilson@byd-dealers.co,+39771751905,1974-04-23,2020-11-12,individual,,,"Oak Ave 123, City_157, 91659",China,phone,0.038
+CUST_0338,Karen Williams,karen.williams@company.com,+52651513533,1960-07-17,2020-12-11,company,Midas 93,TAX665940,"Pine Rd 260, City_119, 83111",Spain,whatsapp,0.659
+CUST_0339,Michael Brown,michael.brown@byd-dealers.co,+49 613-760-56,1975-07-29,2017-05-08,individual,,,"Via 172, City_12, 14686",Germany,phone,0.74
+CUST_0340,James Taylor,james.taylor@hotmail.com,(707) 303 865,2010-09-22,2025-01-27,individual,,,"Rue 57, City_59, 13853",Italy,sms,0.237
+CUST_0341,Richard Davis,richard.davis@gmail.com,+49763593573,1990-10-27,2016-12-30,individual,,,"Via 70, City_185, 26448",Italy,whatsapp,0.632
+CUST_0342,David Jones,,+351629825666,1991-10-07,2020-02-22,individual,,,"Pine Rd 176, City_76, 80119",Brazil,phone,0.157
+CUST_0343,Sarah Davis,sarah.davis@byd-dealers.co,724221974,1975-01-17,2015-03-01,individual,,,"Pine Rd 127, City_84, 57917",Brazil,phone,0.579
+CUST_0344,James Wilson,JAMES.WILSON@BYD-DEALERS.CO,+52 708-643-60,1992-12-30,2024-01-30,individual,,,"Via 51, City_127, 32524",USA,email,0.083
+CUST_0345,Michael Jones,michael.jones@gmail.com,,2010-01-08,2018-06-02,individual,,,"Main St 236, City_117, 61786",Germany,sms,0.772
+CUST_0346,Barbara Anderson,BARBARA.ANDERSON@GMAIL.COM,+44 675-536-44,2012-08-16,2021-11-13,individual,,,"High St 107, City_159, 45000",Mexico,email,0.736
+CUST_0347,Barbara Johnson,barbara.johnson@yahoo.com,+44773992522,2000-02-18,2022-11-27,individual,,,"Oak Ave 105, City_86, 32278",Brazil,sms,0.54
+CUST_0348,Michael Davis,michael.davis@yahoo.com,+351 616-481-54,1990-08-03,2020-06-14,individual,,,"Via 63, City_182, 70717",China,whatsapp,0.678
+CUST_0349,Karen Lopez,karen.lopez@gmail.com,+86 620-500-32,1975-11-15,2015-11-12,individual,,,"High St 142, City_179, 20392",Mexico,phone,0.496
+CUST_0350,James Martinez,james.martinez@hotmail.com,798027317,2007-11-03,2015-03-29,individual,,,"Main St 33, City_60, 69107",Brazil,sms,0.645
+CUST_0351,David Hernandez,david.hernandez@yahoo.com,681626481,2000-11-21,2016-06-24,company,GreenFleet 44,TAX337798,"Rue 248, City_74, 7202",China,whatsapp,0.148
+CUST_0352,Jennifer Martin,jennifer.martin@company.com,+49643286482,1971-05-06,2016-04-23,individual,,,"Oak Ave 163, City_113, 35132",Mexico,phone,0.37
+CUST_0353,Mary Hernandez,mary.hernandez@byd-dealers.co,(631) 125 514,1994-10-21,2023-08-14,individual,,,"Rue 235, City_40, 1562",Portugal,whatsapp,0.97
+CUST_0354,Jessica Martinez,jessica.martinez@yahoo.com,690914909,2011-10-29,2016-04-05,individual,,,"Oak Ave 21, City_174, 73215",USA,email,0.117
+CUST_0355,Karen Davis,karen.davis@gmail.com,+39674605506,1967-07-24,2015-04-03,individual,,,"High St 229, City_132, 52697",Brazil,whatsapp,0.194
+CUST_0356,Karen Thomas,karen.thomas@company.com,(698) 481 112,1975-07-16,2018-11-13,individual,,,"High St 229, City_56, 96401",China,sms,0.888
+CUST_0357,Elizabeth Garcia,elizabeth.garcia@byd-dealers.co,+1757619948,2003-08-24,2015-12-19,individual,,,"Via 156, City_135, 44963",France,sms,0.066
+CUST_0358,James Wilson,james.wilson@hotmail.com,+55653487795,1966-09-09,2024-05-02,individual,,,"Via 284, City_11, 40582",China,whatsapp,0.835
+CUST_0359,Sarah Anderson,sarah.anderson@hotmail.com,+86 767-781-46,1987-06-05,2017-01-04,individual,,,"Pine Rd 331, City_8, 16644",France,sms,0.765
+CUST_0360,Karen Lopez,karen.lopez@company.com,+86 695-624-83,1951-07-29,2024-06-24,individual,,,"Main St 298, City_38, 42901",UK,phone,0.461
+CUST_0361,Jennifer Johnson,jennifer.johnson@company.com,+351 731-298-90,1966-06-10,2023-07-30,individual,,,"Rue 86, City_81, 90780",UK,whatsapp,0.8
+CUST_0362,Patricia Moore,patricia.moore@gmail.com,(799) 596 521,1980-07-13,2025-04-30,company,AutoCorp 56,TAX331854,"High St 97, City_107, 61357",Germany,email,0.916
+CUST_0363,James Taylor,james.taylor@hotmail.com,(644) 826 411,1952-07-31,2023-05-08,individual,,,"Oak Ave 114, City_178, 19659",Germany,whatsapp,0.688
+CUST_0364,Michael Jones,michael.jones@gmail.com,611413054,1967-08-14,2016-03-17,individual,,,"Main St 338, City_121, 16587",France,email,0.909
+CUST_0365,Elizabeth Smith,elizabeth.smith@yahoo.com,+39780012991,1981-07-16,2015-04-30,individual,,,"Rue 143, City_91, 22044",Mexico,phone,0.855
+CUST_0366,Charles Williams,charles.williams@gmail.com,(643) 872 650,1950-05-22,2023-02-19,individual,,,"Via 110, City_94, 92505",France,sms,0.589
+CUST_0367,Jennifer Lopez,jennifer.lopez@yahoo.com,(631) 577 212,1996-08-17,2016-07-10,individual,,,"Avenida 185, City_143, 95651",China,whatsapp,0.041
+CUST_0368,Patricia Gonzalez,patricia.gonzalez@company.com,+86748690665,1986-07-16,2018-04-05,company,TransGlobal 49,TAX981913,"Rue 244, City_46, 2675",France,sms,0.999
+CUST_0369,Richard Anderson,richard.anderson@gmail.com,+1 789-272-18,1982-08-19,2017-03-26,individual,,,"Strasse 305, City_32, 31522",Portugal,sms,0.838
+CUST_0370,Charles Jackson,charles.jackson@byd-dealers.co,730065798,1995-11-19,2018-02-16,individual,,,"High St 233, City_32, 33858",Germany,phone,0.489
+CUST_0371,James Brown,james.brown@byd-dealers.co,762291760,2010-12-08,2018-09-01,individual,,,"High St 319, City_195, 11029",China,sms,0.661
+CUST_0372,Michael Martinez,michael.martinez@company.com,+52 795-132-65,1960-09-08,2019-04-21,individual,,,"Via 193, City_118, 5716",Germany,whatsapp,0.033
+CUST_0373,Jessica Wilson,jessica.wilson@byd-dealers.co,777188496,1999-09-07,2022-09-08,individual,,,"Via 241, City_144, 21487",Portugal,sms,0.507
+CUST_0374,Jessica Jackson,jessica.jackson@company.com,(615) 128 704,1954-01-18,2016-06-09,individual,,,"Main St 179, City_196, 82940",USA,email,0.341
+CUST_0375,Barbara Lopez,barbara.lopez@hotmail.com,+351 776-167-49,1960-04-08,2018-10-14,individual,,,"Rue 276, City_10, 61412",Brazil,sms,0.658
+CUST_0376,Thomas Wilson,thomas.wilson@yahoo.com,,1978-05-25,2019-03-28,individual,,,"High St 166, City_126, 14114",UK,phone,0.691
+CUST_0377,Jessica Thomas,jessica.thomas@hotmail.com,654159168,1994-08-02,2022-02-15,individual,,,"Pine Rd 39, City_74, 35754",Italy,sms,0.048
+CUST_0378,Karen Williams,karen.williams@yahoo.com,714650365,1968-10-25,2018-11-23,individual,,,"Avenida 334, City_130, 40309",Italy,whatsapp,0.433
+CUST_0379,Susan Gonzalez,susan.gonzalez@yahoo.com,+34754845193,1994-10-14,2017-05-22,individual,,,"Avenida 240, City_164, 70824",Brazil,sms,0.809
+CUST_0380,Mary Thomas,mary.thomas@hotmail.com,710128401,1978-08-03,2024-08-24,individual,,,"Pine Rd 33, City_106, 35987",Portugal,phone,0.824
+CUST_0381,Karen Davis,karen.davis@hotmail.com,,1977-11-10,2020-03-16,individual,,,"Strasse 224, City_166, 5850",Germany,whatsapp,0.202
+CUST_0382,James Rodriguez,james.rodriguez@yahoo.com,605344212,1954-12-18,2024-08-21,company,GreenFleet 155,TAX166670,"Rue 209, City_172, 87170",Germany,sms,0.886
+CUST_0383,Linda Brown,linda.brown@gmail.com,(727) 192 343,2003-10-24,2016-05-15,individual,,,"Rue 161, City_150, 97631",USA,phone,0.39
+CUST_0384,Michael Jones,michael.jones@company.com,+351 725-646-57,2012-10-07,2016-04-07,individual,,,"Via 217, City_175, 33289",UK,phone,0.963
+CUST_0385,Jessica Lopez,JESSICA.LOPEZ@YAHOO.COM,+34667909579,1999-08-03,2019-04-25,individual,,,"High St 186, City_137, 31983",Spain,sms,0.858
+CUST_0386,Richard Rodriguez,richard.rodriguez@hotmail.com,769477450,1978-06-16,2024-11-11,individual,,,"Strasse 330, City_9, 36918",China,sms,0.866
+CUST_0387,Susan Hernandez,susan.hernandez@gmail.com,+351 690-530-87,2015-06-04,2024-02-14,individual,,,"Via 168, City_178, 4584",China,phone,0.762
+CUST_0388,John Smith,john.smith@company.com,+33667002447,1996-04-29,2023-01-01,company,MobileSolutions 153,TAX931145,"Via 164, City_123, 97360",Brazil,phone,0.134
+CUST_0389,David Martinez,david.martinez@hotmail.com,+1605565911,1952-01-23,2025-05-09,individual,,,"Pine Rd 314, City_23, 61610",Spain,phone,0.198
+CUST_0390,Richard Martin,richard.martin@gmail.com,+49 603-835-77,1989-01-15,2023-09-03,company,TransGlobal 173,TAX335388,"Pine Rd 105, City_69, 38743",Germany,sms,0.746
+CUST_0391,Susan Miller,susan.miller@company.com,648417669,1986-08-26,2023-11-20,individual,,,"Avenida 149, City_61, 81960",UK,phone,0.451
+CUST_0392,Charles Anderson,charles.anderson@company.com,+1791484660,1984-05-28,2022-12-11,individual,,,"Avenida 306, City_19, 13488",UK,email,0.557
+CUST_0393,Linda Taylor,linda.taylor@yahoo.com,+34 664-616-89,1984-03-05,2018-05-24,company,GreenFleet 34,TAX686741,"Oak Ave 22, City_67, 23264",China,whatsapp,0.504
+CUST_0394,John Williams,john.williams@hotmail.com,+44 632-611-45,2017-02-02,2019-01-16,company,GreenFleet 68,TAX898557,"Rue 136, City_112, 22624",Germany,sms,0.316
+CUST_0395,Sarah Anderson,,+39609626699,1992-03-10,2017-12-01,individual,,,"Strasse 240, City_30, 65868",Mexico,whatsapp,0.041
+CUST_0396,Jessica Anderson,jessica.anderson@hotmail.com,+33676266929,1966-03-17,2024-05-12,individual,,,"Avenida 261, City_145, 87918",Mexico,email,0.586
+CUST_0397,Charles Garcia,charles.garcia@byd-dealers.co,+44 672-797-97,1960-12-11,2019-06-03,individual,,,"Rue 55, City_40, 4784",China,sms,0.081
+CUST_0398,William Martin,william.martin@gmail.com,(787) 851 916,2001-01-23,2016-06-13,individual,,,"Avenida 25, City_83, 8279",France,sms,0.744
+CUST_0399,Richard Rodriguez,richard.rodriguez@byd-dealers.co,+39704287953,1986-02-06,2018-03-13,individual,,,"Oak Ave 335, City_31, 40131",Portugal,sms,0.491
+CUST_0400,Karen Jones,karen.jones@company.com,704176988,1992-09-28,2018-01-04,individual,,,"High St 217, City_194, 56382",USA,phone,0.811
+CUST_0401,Susan Williams,,+86773841650,2011-07-26,2023-01-02,individual,,,"High St 254, City_75, 62370",Portugal,sms,0.437
+CUST_0402,John Jones,john.jones@hotmail.com,+351 741-178-15,1996-01-23,2016-03-16,individual,,,"High St 212, City_119, 87619",UK,whatsapp,0.72
+CUST_0403,William Jackson,william.jackson@gmail.com,+86648911122,1985-04-03,2015-07-05,individual,,,"Rue 153, City_151, 95908",Brazil,sms,0.455
+CUST_0404,William Hernandez,william.hernandez@hotmail.com,(772) 208 544,1997-12-10,2015-03-15,individual,,,"Main St 60, City_44, 86957",Brazil,sms,0.477
+CUST_0405,Jessica Martinez,jessica.martinez@company.com,(622) 228 238,1951-03-31,2017-02-20,individual,,,"Pine Rd 9, City_7, 28424",Italy,phone,0.481
+CUST_0406,Susan Moore,susan.moore@byd-dealers.co,+1 629-270-29,2016-04-12,2022-11-17,individual,,,"Via 249, City_6, 59918",Portugal,phone,0.585
+CUST_0407,Charles Gonzalez,,,2006-07-23,2024-07-03,individual,,,"Via 213, City_189, 76846",Spain,whatsapp,0.596
+CUST_0408,Jessica Gonzalez,jessica.gonzalez@yahoo.com,+86791740850,1955-06-13,2020-12-03,individual,,,"Rue 296, City_142, 9324",China,sms,0.268
+CUST_0409,Patricia Taylor,patricia.taylor@byd-dealers.co,+34677312305,2015-02-25,2017-02-26,individual,,,"Pine Rd 225, City_130, 29796",Brazil,whatsapp,0.588
+CUST_0410,Joseph Jones,joseph.jones@byd-dealers.co,643493456,2005-10-15,2017-04-28,individual,,,"Via 45, City_34, 23713",France,sms,0.199
+CUST_0411,Susan Taylor,susan.taylor@gmail.com,(691) 793 262,1965-09-04,2024-04-14,company,Midas 9,TAX454140,"High St 221, City_159, 30712",China,phone,0.121
+CUST_0412,William Hernandez,william.hernandez@yahoo.com,+49 780-151-66,1991-01-05,2024-06-09,individual,,,"High St 55, City_144, 6501",France,phone,0.507
+CUST_0413,Michael Lopez,michael.lopez@byd-dealers.co,+86 639-762-56,1980-01-08,2024-03-09,individual,,,"Via 104, City_107, 1863",UK,sms,0.245
+CUST_0414,Elizabeth Thomas,elizabeth.thomas@byd-dealers.co,+39742176913,1987-11-01,2023-10-30,individual,,,"Strasse 220, City_105, 61129",Spain,whatsapp,0.952
+CUST_0415,Joseph Jones,joseph.jones@yahoo.com,(680) 511 890,1964-09-28,2019-11-13,individual,,,"Oak Ave 19, City_148, 8577",USA,whatsapp,0.978
+CUST_0416,Richard Moore,richard.moore@company.com,(735) 725 250,2012-10-29,2019-07-13,individual,,,"Via 106, City_179, 46252",Italy,sms,0.888
+CUST_0417,Elizabeth Williams,,(654) 195 623,1999-07-03,2018-07-02,individual,,,"Oak Ave 326, City_6, 4655",Italy,whatsapp,0.89
+CUST_0418,Elizabeth Wilson,elizabeth.wilson@gmail.com,(631) 148 874,2008-05-26,2016-05-25,individual,,,"Main St 294, City_117, 45430",UK,phone,0.983
+CUST_0419,Elizabeth Martinez,elizabeth.martinez@yahoo.com,+1628246637,1979-05-31,2020-10-16,individual,,,"Via 185, City_26, 20209",France,sms,0.712
+CUST_0420,Robert Johnson,robert.johnson@hotmail.com,757904326,2000-02-24,2020-10-26,individual,,,"Via 136, City_163, 56498",USA,sms,0.997
+CUST_0421,Jennifer Jones,jennifer.jones@byd-dealers.co,+52 777-317-68,1992-06-19,2015-05-14,individual,,,"Rue 287, City_31, 79852",France,email,0.852
+CUST_0422,Barbara Jackson,barbara.jackson@gmail.com,(675) 597 128,1962-10-26,2016-08-05,individual,,,"Main St 216, City_79, 38156",Spain,sms,0.216
+CUST_0423,Patricia Moore,patricia.moore@byd-dealers.co,690683736,1983-11-07,2020-04-30,individual,,,"Oak Ave 311, City_196, 19156",China,sms,0.505
+CUST_0424,Joseph Jones,joseph.jones@yahoo.com,662497754,1985-06-22,2018-10-20,individual,,,"Via 344, City_189, 37356",Spain,phone,0.646
+CUST_0425,Charles Martinez,charles.martinez@yahoo.com,+55 745-634-34,2017-05-03,2020-05-03,individual,,,"High St 10, City_169, 70711",Portugal,email,0.18
+CUST_0426,Michael Davis,michael.davis@yahoo.com,(702) 703 146,1994-02-03,2024-08-31,company,GreenFleet 112,TAX125225,"Rue 271, City_98, 34708",Mexico,email,0.091
+CUST_0427,Jennifer Martinez,jennifer.martinez@gmail.com,+1615814534,2005-02-16,2018-08-25,individual,,,"Avenida 30, City_100, 13942",UK,sms,0.32
+CUST_0428,William Gonzalez,william.gonzalez@gmail.com,+55732333160,1995-08-19,2023-06-09,individual,,,"Avenida 59, City_16, 42724",France,sms,0.465
+CUST_0429,Jessica Smith,jessica.smith@gmail.com,+55 663-881-81,2008-06-15,2023-10-22,individual,,,"Strasse 291, City_115, 11998",Germany,phone,0.846
+CUST_0430,Barbara Moore,barbara.moore@yahoo.com,611218476,1950-02-02,2024-02-11,individual,,,"Avenida 318, City_168, 22939",Portugal,sms,0.001
+CUST_0431,Karen Rodriguez,karen.rodriguez@company.com,(611) 265 856,1997-12-01,2021-04-25,individual,,,"Strasse 46, City_179, 17118",USA,whatsapp,0.83
+CUST_0432,Michael Martin,michael.martin@company.com,(662) 778 429,1980-08-25,2017-05-12,individual,,,"Rue 307, City_5, 91681",Brazil,email,0.134
+CUST_0433,Jessica Smith,jessica.smith@byd-dealers.co,744453562,1957-04-13,2023-10-30,company,AutoCorp 138,,"Via 344, City_173, 17176",Brazil,sms,0.353
+CUST_0434,Barbara Gonzalez,barbara.gonzalez@gmail.com,+44719340407,1950-11-03,2017-06-26,individual,,,"Rue 144, City_50, 12792",Italy,whatsapp,0.816
+CUST_0435,Linda Taylor,LINDA.TAYLOR@BYD-DEALERS.CO,+55601915395,1967-08-05,2024-03-17,individual,,,"Avenida 57, City_146, 66578",Brazil,phone,0.494
+CUST_0436,Karen Jackson,karen.jackson@gmail.com,+55740413206,2015-05-24,2023-10-10,individual,,,"Main St 348, City_178, 89832",Mexico,whatsapp,0.533
+CUST_0437,Joseph Smith,joseph.smith@gmail.com,709219916,1974-08-02,2016-05-13,individual,,,"Via 239, City_93, 68797",Spain,phone,0.759
+CUST_0438,William Wilson,william.wilson@byd-dealers.co,+33 788-331-98,1988-01-09,2015-11-01,company,MobileSolutions 43,TAX165896,"High St 321, City_8, 63910",Brazil,email,0.432
+CUST_0439,David Rodriguez,david.rodriguez@company.com,+44619571852,2003-10-29,2021-12-12,individual,,,"Via 49, City_149, 17361",Spain,email,0.086
+CUST_0440,Richard Hernandez,richard.hernandez@hotmail.com,+86 677-725-90,1988-09-28,2015-09-27,individual,,,"Main St 29, City_76, 50998",Italy,sms,0.402
+CUST_0441,Karen Martin,,+1 686-766-96,1952-05-01,2020-02-03,individual,,,"Pine Rd 301, City_28, 14459",Brazil,email,0.012
+CUST_0442,Michael Jackson,michael.jackson@company.com,649908435,1971-10-25,2016-07-17,individual,,,"Oak Ave 31, City_80, 77614",Portugal,whatsapp,0.436
+CUST_0443,Charles Moore,charles.moore@company.com,(602) 630 700,2009-01-01,2022-08-10,individual,,,"Main St 122, City_109, 46064",Italy,phone,0.195
+CUST_0444,Robert Hernandez,robert.hernandez@byd-dealers.co,(757) 406 528,1979-06-26,2016-10-26,individual,,,"Via 22, City_57, 1484",China,phone,0.639
+CUST_0445,Karen Miller,karen.miller@company.com,+1707458087,1966-07-13,2024-04-06,company,GreenFleet 3,,"High St 16, City_37, 39086",Spain,whatsapp,0.44
+CUST_0446,James Miller,james.miller@company.com,+44647926850,1967-08-02,2015-03-30,individual,,,"High St 135, City_6, 89795",UK,email,0.137
+CUST_0447,Michael Martinez,michael.martinez@company.com,790842079,1955-11-13,2016-04-30,individual,,,"Pine Rd 67, City_50, 70803",UK,whatsapp,0.378
+CUST_0448,Karen Wilson,karen.wilson@gmail.com,+55743738689,1976-05-23,2023-11-09,individual,,,"Main St 127, City_162, 37709",Italy,sms,0.873
+CUST_0449,Robert Taylor,robert.taylor@hotmail.com,(727) 631 575,1966-01-22,2018-08-11,individual,,,"Via 270, City_184, 65853",Brazil,sms,0.474
+CUST_0450,Mary Miller,mary.miller@hotmail.com,701222437,2001-04-05,2016-10-05,company,GreenFleet 66,TAX240855,"Avenida 44, City_114, 69002",China,email,0.352
+CUST_0451,Thomas Martin,thomas.martin@byd-dealers.co,(669) 491 125,1966-02-10,2019-12-15,individual,,,"High St 331, City_92, 11802",Portugal,email,0.295
+CUST_0452,Linda Brown,linda.brown@yahoo.com,(664) 409 863,2011-04-29,2024-06-24,individual,,,"Oak Ave 310, City_193, 94871",Spain,whatsapp,0.74
+CUST_0453,Elizabeth Martinez,elizabeth.martinez@byd-dealers.co,+55 720-769-75,2018-04-15,2016-09-03,company,MobileSolutions 59,TAX320069,"Pine Rd 243, City_133, 77939",China,sms,0.786
+CUST_0454,David Williams,david.williams@byd-dealers.co,+86 695-242-83,1961-07-07,2018-06-05,company,AutoCorp 128,TAX974825,"Rue 182, City_58, 55938",Mexico,sms,0.426
+CUST_0455,Elizabeth Hernandez,elizabeth.hernandez@gmail.com,(745) 744 918,2004-02-06,2025-03-31,individual,,,"Strasse 201, City_53, 52201",Italy,sms,0.064
+CUST_0456,Jessica Brown,jessica.brown@company.com,+33608605813,2011-10-25,2021-10-07,individual,,,"Pine Rd 96, City_18, 51579",Portugal,phone,0.284
+CUST_0457,Thomas Williams,thomas.williams@gmail.com,642153883,1959-12-08,2016-06-12,individual,,,"High St 245, City_100, 28063",Portugal,phone,0.13
+CUST_0458,Susan Taylor,susan.taylor@company.com,673938124,1968-02-05,2015-01-31,company,TransGlobal 17,TAX734229,"Rue 127, City_146, 65350",France,email,0.46
+CUST_0459,Elizabeth Anderson,elizabeth.anderson@company.com,666876619,1966-02-10,2025-02-03,individual,,,"Via 222, City_99, 87386",USA,email,0.183
+CUST_0460,Mary Davis,mary.davis@yahoo.com,+33732469563,1986-11-24,2023-07-18,individual,,,"High St 189, City_194, 14791",USA,whatsapp,0.504
+CUST_0461,Joseph Garcia,joseph.garcia@byd-dealers.co,,2007-04-26,2022-10-15,individual,,,"Strasse 237, City_88, 98774",USA,phone,0.399
+CUST_0462,Mary Smith,mary.smith@hotmail.com,723844577,1956-02-14,2015-12-05,individual,,,"Via 125, City_36, 62707",Germany,phone,0.82
+CUST_0463,James Martin,james.martin@yahoo.com,+49 771-881-11,2010-10-09,2018-01-24,individual,,,"Oak Ave 184, City_56, 94639",China,phone,0.034
+CUST_0464,Mary Thomas,mary.thomas@gmail.com,614070112,2003-09-01,2015-01-20,individual,,,"Pine Rd 194, City_64, 50105",France,phone,0.909
+CUST_0465,James Wilson,,,1967-03-29,2022-08-17,individual,,,"High St 113, City_171, 23004",USA,email,0.724
+CUST_0466,Thomas Brown,thomas.brown@hotmail.com,714858243,1960-11-02,2017-08-09,individual,,,"Rue 183, City_45, 2965",Spain,whatsapp,0.402
+CUST_0467,Richard Miller,richard.miller@company.com,+44 617-323-62,1977-01-19,2023-08-10,individual,,,"Oak Ave 53, City_65, 13418",Germany,sms,0.6
+CUST_0468,David Garcia,david.garcia@company.com,+86 685-118-87,2002-06-27,2020-01-13,individual,,,"Pine Rd 328, City_129, 78000",Italy,email,0.705
+CUST_0469,James Martin,james.martin@hotmail.com,+39 615-240-57,1994-09-29,2018-04-29,individual,,,"Pine Rd 193, City_165, 5968",UK,sms,0.238
+CUST_0470,John Rodriguez,john.rodriguez@gmail.com,(792) 124 334,2015-10-01,2018-09-18,individual,,,"Main St 106, City_171, 33550",Brazil,phone,0.801
+CUST_0471,Richard Thomas,richard.thomas@gmail.com,+86 649-153-91,1962-09-12,2017-04-16,individual,,,"Pine Rd 89, City_61, 67509",Portugal,sms,0.078
+CUST_0472,Jennifer Miller,jennifer.miller@hotmail.com,770618589,1968-01-26,2018-01-18,company,TransGlobal 21,TAX477048,"Strasse 204, City_43, 62697",Germany,sms,0.441
+CUST_0473,Jessica Smith,jessica.smith@gmail.com,+351748405115,2015-03-11,2016-12-20,individual,,,"Avenida 238, City_117, 38122",France,sms,0.375
+CUST_0474,David Jones,david.jones@hotmail.com,,1994-12-02,2023-03-11,individual,,,"Strasse 252, City_107, 52727",USA,whatsapp,0.97
+CUST_0475,Jessica Martinez,jessica.martinez@byd-dealers.co,751829400,1964-07-26,2017-03-06,individual,,,"Rue 131, City_131, 93946",Spain,whatsapp,0.489
+CUST_0476,Richard Wilson,richard.wilson@gmail.com,+44 778-781-92,1963-04-08,2017-12-06,individual,,,"Oak Ave 349, City_66, 33429",Spain,phone,0.602
+CUST_0477,Patricia Williams,patricia.williams@byd-dealers.co,+33713533396,1964-11-16,2024-04-21,individual,,,"Strasse 155, City_151, 41367",France,email,0.734
+CUST_0478,Charles Lopez,charles.lopez@hotmail.com,(601) 272 935,1994-02-11,2015-01-07,individual,,,"Strasse 214, City_168, 38793",Germany,phone,0.733
+CUST_0479,Barbara Garcia,barbara.garcia@hotmail.com,752227634,1969-01-26,2017-01-30,individual,,,"Pine Rd 94, City_67, 54581",Germany,email,0.441
+CUST_0480,Robert Martinez,robert.martinez@gmail.com,+55728284530,1993-07-12,2022-07-18,individual,,,"Main St 5, City_69, 99539",France,email,0.955
+CUST_0481,Michael Thomas,michael.thomas@yahoo.com,727032189,2017-11-27,2018-10-12,individual,,,"Rue 173, City_175, 45967",UK,phone,0.999
+CUST_0482,Richard Gonzalez,richard.gonzalez@company.com,787450698,1986-01-18,2023-02-18,individual,,,"Main St 72, City_155, 17108",Italy,whatsapp,0.869
+CUST_0483,Barbara Anderson,barbara.anderson@byd-dealers.co,+39 763-932-51,1951-06-29,2022-02-08,individual,,,"Rue 24, City_174, 59236",USA,sms,0.234
+CUST_0484,Karen Williams,karen.williams@byd-dealers.co,678883240,2004-06-21,2017-03-10,individual,,,"Main St 267, City_33, 66264",Mexico,whatsapp,0.797
+CUST_0485,Joseph Garcia,joseph.garcia@byd-dealers.co,+39656811901,1965-04-16,2023-06-13,company,AutoCorp 28,TAX850534,"Oak Ave 15, City_84, 51264",Portugal,phone,0.766
+CUST_0486,Jessica Brown,jessica.brown@byd-dealers.co,+44754611328,2003-11-22,2015-09-22,individual,,,"Strasse 194, City_168, 85161",Italy,sms,0.785
+CUST_0487,Linda Rodriguez,linda.rodriguez@gmail.com,+55799881804,1960-06-01,2021-06-04,individual,,,"Strasse 161, City_148, 97589",Brazil,email,0.002
+CUST_0488,Sarah Miller,sarah.miller@company.com,+49628611441,1985-06-19,2015-02-07,individual,,,"Rue 236, City_38, 39905",China,sms,0.837
+CUST_0489,John Martin,john.martin@gmail.com,+351 670-968-83,1992-11-28,2022-01-28,individual,,,"Avenida 254, City_181, 50375",Germany,whatsapp,0.059
+CUST_0490,Michael Davis,michael.davis@hotmail.com,(768) 968 263,1951-12-08,2021-02-22,individual,,,"Via 217, City_90, 52296",Portugal,whatsapp,0.391
+CUST_0491,Michael Moore,michael.moore@yahoo.com,(717) 770 267,2001-10-12,2016-07-17,individual,,,"Avenida 248, City_38, 28494",Spain,phone,0.218
+CUST_0492,Barbara Jackson,barbara.jackson@hotmail.com,+1615121374,1958-08-14,2018-12-27,company,MobileSolutions 14,,"Rue 264, City_152, 57861",Italy,sms,0.97
+CUST_0493,Mary Brown,mary.brown@yahoo.com,+1 799-574-93,1984-04-12,2018-02-01,individual,,,"Rue 228, City_3, 16728",China,email,0.117
+CUST_0494,Thomas Davis,,673477442,2012-03-28,2023-05-11,individual,,,"Oak Ave 304, City_99, 64463",Portugal,sms,1.0
+CUST_0495,Charles Jones,charles.jones@yahoo.com,749266263,1998-02-15,2023-10-15,individual,,,"High St 251, City_133, 77640",Italy,email,0.539
+CUST_0496,Patricia Garcia,patricia.garcia@gmail.com,+44 610-231-83,1968-07-02,2022-04-27,individual,,,"Avenida 288, City_193, 5588",Mexico,email,0.085
+CUST_0497,Elizabeth Lopez,elizabeth.lopez@gmail.com,(768) 646 555,1962-07-19,2021-06-21,individual,,,"Rue 161, City_156, 71544",Spain,email,0.511
+CUST_0498,Linda Johnson,linda.johnson@hotmail.com,+55758855577,1982-03-19,2018-02-10,individual,,,"Strasse 319, City_20, 73069",Germany,sms,0.255
+CUST_0499,Richard Anderson,richard.anderson@byd-dealers.co,+49618940280,2006-06-25,2023-03-21,individual,,,"Pine Rd 325, City_183, 49777",USA,phone,0.564
+CUST_0500,John Hernandez,john.hernandez@gmail.com,+39 669-227-78,1959-11-14,2022-09-02,individual,,,"Rue 34, City_164, 12662",Portugal,whatsapp,0.363
+CUST_DUP1,John Brown,john.brown@hotmail.com,704042418,2014-01-10,2024-09-12,individual,,,"Avenida 3, City_12, 91053",UK,email,0.848
+CUST_DUP2,Richard Davis,richard.davis@gmail.com,+49763593573,1990-10-27,2016-12-30,individual,,,"Via 70, City_185, 26448",Italy,whatsapp,0.632
